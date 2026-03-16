@@ -1,3 +1,7 @@
 # Trabajo_Scratch_AmongUs
-
-https://scratch.mit.edu/projects/1291116112/
+## Integrantes
+-Juan David Merchan Ceron
+-Brayan Esteban Benitez Ome
+-Kevin Leonardo Mendoza Huertas
+# Link de Scratch
+https://scratch.mit.edu/projects/1291151569/editor
